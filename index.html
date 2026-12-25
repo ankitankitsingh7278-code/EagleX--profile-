@@ -1,47 +1,500 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ankit Singh Rajput | EAGLEX</title>
-  <meta name="description" content="Ankit Singh Rajput, founder of EAGLEX. Forex and crypto trading, NSE and BSE market interest, and digital creator.">
+
+  <title>EAGLEX TRADING | Stock, Forex, Crypto & Commodities</title>
+
+  <meta name="description" content="Welcome to EAGLEX TRADING. Explore stock markets, forex, cryptocurrency, commodities, technical analysis, trading education and risk management.">
+
+  <meta name="keywords" content="EagleX Trading, Stock Market, Forex, Crypto, NSE, BSE, Bitcoin, Commodities, Trading Education">
+
   <meta name="author" content="Ankit Singh Rajput">
+  <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#090909">
+
+  <link rel="canonical" href="https://ankitankitsingh7278-code.github.io/EagleX--profile-/">
+
   <style>
-    *{box-sizing:border-box} body{margin:0;background:#090909;color:#f6f1e5;font-family:Arial,Helvetica,sans-serif}
-    .wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px}
-    .card{max-width:980px;width:100%;display:grid;grid-template-columns: minmax(240px,360px) 1fr;gap:42px;align-items:center;
-      background:linear-gradient(145deg,#171717,#0c0c0c);border:1px solid #8f6d22;border-radius:24px;padding:34px;box-shadow:0 18px 60px #000}
-    .photo{width:100%;height:440px;object-fit:cover;object-position:center 25%;border-radius:18px;border:2px solid #c59a35}
-    .brand{color:#d7ad4b;letter-spacing:5px;font-size:14px;font-weight:bold}
-    h1{font-size:clamp(34px,6vw,58px);margin:14px 0 8px;line-height:1.05}
-    h2{color:#d7ad4b;font-size:18px;font-weight:500;margin:0 0 22px}
-    p{color:#c8c4bb;line-height:1.7;font-size:16px}
-    .tag{display:inline-block;border:1px solid #70551e;color:#e4c36e;padding:9px 13px;border-radius:30px;margin:8px 8px 0 0;font-size:13px}
-    .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-    .links a{color:#111;background:#d7ad4b;text-decoration:none;font-weight:bold;padding:12px 18px;border-radius:8px}
-    footer{color:#777;text-align:center;margin-top:24px;font-size:12px}
-    @media(max-width:700px){.card{grid-template-columns:1fr;gap:24px;padding:22px}.photo{height:340px;max-width:100%}.wrap{padding:18px}}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #090909;
+      color: #f6f1e5;
+      font-family: Arial, sans-serif;
+    }
+
+    :root {
+      --gold: #d7ad4b;
+      --dark: #090909;
+      --gray: #bdb8ad;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 7%;
+      background: #101010;
+      border-bottom: 1px solid #60491d;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-size: 25px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      min-height: 580px;
+      padding: 100px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background:
+        radial-gradient(ellipse at 80% 40%, #473716 0%, transparent 45%),
+        linear-gradient(120deg, #080808, #17130b);
+    }
+
+    .hero-label {
+      color: var(--gold);
+      letter-spacing: 5px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 85px);
+      margin: 22px 0;
+      line-height: 1.05;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: var(--gray);
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: #090909;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 14px 24px;
+      border-radius: 7px;
+      margin-top: 28px;
+      width: fit-content;
+    }
+
+    .section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+      color: var(--gold);
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: var(--gray);
+      line-height: 1.7;
+    }
+
+    .markets {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .market-card {
+      background: linear-gradient(145deg, #1a1a1a, #101010);
+      border: 1px solid #57431c;
+      padding: 28px 20px;
+      border-radius: 14px;
+      transition: 0.3s;
+    }
+
+    .market-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold);
+    }
+
+    .market-card .symbol {
+      font-size: 34px;
+    }
+
+    .market-card h3 {
+      color: var(--gold);
+      margin: 17px 0 12px;
+    }
+
+    .market-card p {
+      color: var(--gray);
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    .education {
+      background: #111;
+    }
+
+    .learning-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .learn-card {
+      border: 1px solid #40351d;
+      padding: 25px;
+      border-radius: 12px;
+      background: #171717;
+    }
+
+    .learn-card h3 {
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .learn-card p {
+      color: var(--gray);
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .founder-photo {
+      width: 100%;
+      max-height: 430px;
+      object-fit: cover;
+      object-position: center 25%;
+      border: 2px solid var(--gold);
+      border-radius: 15px;
+    }
+
+    .about h2 {
+      color: var(--gold);
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .about h3 {
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      color: var(--gray);
+      line-height: 1.9;
+    }
+
+    .contact {
+      text-align: center;
+      background: #15120b;
+    }
+
+    .contact h2 {
+      color: var(--gold);
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      color: var(--gray);
+      line-height: 1.8;
+    }
+
+    .disclaimer {
+      background: #101010;
+      border: 1px solid #473716;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 30px;
+      color: #aaa;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    footer {
+      padding: 30px 15px;
+      text-align: center;
+      background: #050505;
+      color: #888;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    @media(max-width: 850px) {
+      .markets {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .learning-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+
+      .founder-photo {
+        max-width: 380px;
+      }
+    }
+
+    @media(max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      .hero {
+        min-height: 480px;
+        padding: 65px 7%;
+      }
+
+      .markets,
+      .learning-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 55px 7%;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <main class="wrap">
-    <section class="card">
-      <div><img class="photo" src="ankit-photo.jpg" alt="Ankit Singh"></div>
-      <div>
-        <div class="brand">🦅 EAGLEX</div>
-        <h1>ANKIT SINGH RAJPUT</h1>
-        <h2>Founder • EAGLEX</h2>
-        <p>Forex & crypto trading enthusiast, interested in NSE and BSE markets, and digital creator building the EAGLEX identity with a focus on learning, discipline, and digital growth.</p>
-        <span class="tag">Forex Trading</span><span class="tag">Crypto Trading</span><span class="tag">NSE</span><span class="tag">BSE</span><span class="tag">Digital Creator</span><span class="tag">EAGLEX</span>
-        <div class="links">
-          <a href="#" onclick="alert('Add your Instagram profile link here.');return false;">Instagram</a>
-          <a href="#" onclick="alert('Add your YouTube channel link here.');return false;">YouTube</a>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer>© <span id="year"></span> Ankit Singh Rajput • EAGLEX</footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+<header>
+  <div class="logo">🦅 EAGLEX</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#markets">Markets</a>
+    <a href="#education">Education</a>
+    <a href="#about">Founder</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-label">WELCOME TO EAGLEX</div>
+
+  <h1>
+    EAGLEX <span>TRADING</span>
+  </h1>
+
+  <p>
+    Explore the world of financial markets.
+    Learn about Stock Market, Forex, Cryptocurrency
+    and Commodities with knowledge, discipline
+    and responsible risk management.
+  </p>
+
+  <a href="#markets" class="btn">EXPLORE MARKETS →</a>
+</section>
+
+<section class="section" id="markets">
+
+  <div class="section-title">
+    <h2>OUR MARKETS</h2>
+    <p>Explore different financial market categories.</p>
+  </div>
+
+  <div class="markets">
+
+    <div class="market-card">
+      <div class="symbol">📈</div>
+      <h3>Stock Market</h3>
+      <p>Learn about NSE, BSE, shares, equities and stock market fundamentals.</p>
+    </div>
+
+    <div class="market-card">
+      <div class="symbol">💱</div>
+      <h3>Forex Market</h3>
+      <p>Understand currency pairs, forex basics and international currency markets.</p>
+    </div>
+
+    <div class="market-card">
+      <div class="symbol">₿</div>
+      <h3>Crypto Market</h3>
+      <p>Explore Bitcoin, blockchain, cryptocurrency and digital asset fundamentals.</p>
+    </div>
+
+    <div class="market-card">
+      <div class="symbol">🥇</div>
+      <h3>Commodities</h3>
+      <p>Learn about gold, silver, crude oil and other commodity markets.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section education" id="education">
+
+  <div class="section-title">
+    <h2>TRADING EDUCATION</h2>
+    <p>Build your financial market knowledge step by step.</p>
+  </div>
+
+  <div class="learning-grid">
+
+    <div class="learn-card">
+      <h3>Technical Analysis</h3>
+      <p>Understand charts, candlesticks, trends and technical indicators.</p>
+    </div>
+
+    <div class="learn-card">
+      <h3>Fundamental Analysis</h3>
+      <p>Learn about company performance, financial statements and market fundamentals.</p>
+    </div>
+
+    <div class="learn-card">
+      <h3>Risk Management</h3>
+      <p>Understand capital protection, risk awareness and responsible decision-making.</p>
+    </div>
+
+    <div class="learn-card">
+      <h3>Trading Psychology</h3>
+      <p>Learn about discipline, patience and emotional decision-making.</p>
+    </div>
+
+    <div class="learn-card">
+      <h3>Market Knowledge</h3>
+      <p>Explore financial markets, economic concepts and market terminology.</p>
+    </div>
+
+    <div class="learn-card">
+      <h3>Beginner Learning</h3>
+      <p>Start with basic concepts and gradually build your trading knowledge.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="about">
+
+  <div class="about">
+
+    <div>
+      <img
+        src="ankit-photo.jpg"
+        alt="EAGLEX Founder Ankit Singh Rajput"
+        class="founder-photo">
+    </div>
+
+    <div>
+      <h2>ABOUT THE FOUNDER</h2>
+
+      <h3>ANKIT SINGH RAJPUT</h3>
+
+      <p>
+        Founder of EAGLEX Trading.
+
+        Building a digital identity focused on
+        financial market education, trading knowledge,
+        technology and digital growth.
+
+        The vision of EAGLEX is to make financial
+        market knowledge easier to explore.
+      </p>
+
+      <a href="#contact" class="btn">CONTACT EAGLEX</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+
+  <h2>WELCOME TO EAGLEX</h2>
+
+  <p>
+    Learn. Explore. Grow.
+    <br>
+    Your journey into financial market education starts here.
+  </p>
+
+  <div class="disclaimer">
+    <strong>Important Disclaimer:</strong>
+    EAGLEX provides educational information only.
+    Content on this website is not investment advice,
+    a recommendation to buy or sell, or a promise of returns.
+    Financial markets involve risk. Always conduct
+    independent research and understand the risks.
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+  <div>🦅 EAGLEX TRADING</div>
+  <div>Founder: Ankit Singh Rajput</div>
+  <div>© <span id="year"></span> EAGLEX. All Rights Reserved.</div>
+  <div>Trade Smart. Think Big.</div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
 </body>
 </html>
